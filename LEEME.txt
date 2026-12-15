@@ -37,6 +37,12 @@ AGREGAR NIVELES NUEVOS
    - En la app: ⚙ → "Importar nivel" → elige el archivo. Listo, sin tocar GitHub.
 
 ACTUALIZAR LA APP
-   - Cuando Claude te mande archivos nuevos, súbelos igual que en el paso 2
-     (GitHub reemplaza los que tengan el mismo nombre).
+   - En el repositorio toca "Add file" → "Upload files".
+   - Arrastra todo lo que hay dentro de la carpeta nueva y toca "Commit changes"
+     (GitHub reemplaza los archivos que tengan el mismo nombre).
    - Al abrir la app aparecerá "Hay una versión nueva" → "Actualizar".
+
+AHORRO DE DATOS
+   - En ⚙ → "Datos del celular": "Usar internet solo con wifi" viene encendido.
+     En Android funciona solo. En iPhone usa "Modo sin datos" al salir de casa,
+     o apaga los datos para Safari en Ajustes → Datos celulares.
