@@ -1,0 +1,75 @@
+{
+"id":"k1","modo":"nino","nivel":1,"titulo":"Mis primeras palabras","libro":"Basado en los temas de Touchstone 1","color":"#ff6b4a",
+"lecciones":[
+{"n":1,"t":"Hello!","es":"¡Hola!","ico":"👋","color":"#ff6b4a",
+"intro":"En esta lección vas a aprender a saludar, a despedirte y a decir tu nombre en inglés.",
+"w":[["hello","hola","👋"],["goodbye","adiós","🙋"],["good morning","buenos días","🌅"],["good night","buenas noches","🌙"],["thank you","gracias","🙏"],["please","por favor","🥺"],["yes","sí","👍"],["no","no","👎"],["friend","amigo","🧑‍🤝‍🧑"]],
+"f":[["Hello! My name is Alex.","¡Hola! Me llamo Alex."],["What's your name?","¿Cómo te llamas?"],["Nice to meet you!","¡Mucho gusto!"]],
+"cuento":{"t":"Alex conoce a Lily","p":[["Alex","👦"],["Lily","👧"]],"fondo":"parque","l":[[0,"Hello!","¡Hola!"],[1,"Hi! What's your name?","¡Hola! ¿Cómo te llamas?"],[0,"My name is Alex. What's your name?","Me llamo Alex. ¿Y tú cómo te llamas?"],[1,"My name is Lily.","Me llamo Lily."],[0,"Nice to meet you, Lily!","¡Mucho gusto, Lily!"],[1,"Nice to meet you too! Goodbye!","¡Mucho gusto también! ¡Adiós!"]]}},
+
+{"n":2,"t":"Numbers","es":"Los números","ico":"🔢","color":"#2f7ea0",
+"intro":"Vamos a contar del uno al diez en inglés y a decir cuántos años tienes.",
+"w":[["one","uno","1️⃣"],["two","dos","2️⃣"],["three","tres","3️⃣"],["four","cuatro","4️⃣"],["five","cinco","5️⃣"],["six","seis","6️⃣"],["seven","siete","7️⃣"],["eight","ocho","8️⃣"],["nine","nueve","9️⃣"],["ten","diez","🔟"]],
+"f":[["How old are you?","¿Cuántos años tienes?"],["I'm eight years old.","Tengo ocho años."],["One, two, three, go!","¡Uno, dos, tres, ya!"]],
+"cuento":{"t":"El pastel de cumpleaños","p":[["Lily","👧"],["Alex","👦"]],"fondo":"casa","l":[[0,"Happy birthday, Alex!","¡Feliz cumpleaños, Alex!"],[1,"Thank you!","¡Gracias!"],[0,"How old are you?","¿Cuántos años tienes?"],[1,"I'm eight years old!","¡Tengo ocho años!"],[0,"Let's count the candles. One, two, three, four…","Contemos las velas. Uno, dos, tres, cuatro…"],[1,"Five, six, seven, eight! Eight candles!","¡Cinco, seis, siete, ocho! ¡Ocho velas!"]]}},
+
+{"n":3,"t":"Colors","es":"Los colores","ico":"🎨","color":"#9b5de5",
+"intro":"Aprende los colores y a decir de qué color son las cosas.",
+"w":[["red","rojo","🔴"],["blue","azul","🔵"],["yellow","amarillo","🟡"],["green","verde","🟢"],["orange","naranja","🟠"],["purple","morado","🟣"],["pink","rosa","🩷"],["black","negro","⚫"],["white","blanco","⚪"],["brown","café","🟤"]],
+"f":[["What color is it?","¿De qué color es?"],["It's red.","Es rojo."],["My favorite color is blue.","Mi color favorito es el azul."]],
+"cuento":{"t":"El arcoíris","p":[["Alex","👦"],["Toby","🐶"]],"fondo":"parque","l":[[0,"Look, Toby! A rainbow!","¡Mira, Toby! ¡Un arcoíris!"],[1,"Woof! What colors?","¡Guau! ¿Qué colores?"],[0,"Red, orange, yellow, green, blue, purple!","¡Rojo, naranja, amarillo, verde, azul, morado!"],[1,"What's your favorite color?","¿Cuál es tu color favorito?"],[0,"My favorite color is blue. And you?","Mi favorito es el azul. ¿Y el tuyo?"],[1,"Brown! Like me!","¡El café! ¡Como yo!"]]}},
+
+{"n":4,"t":"My classroom","es":"Mi salón","ico":"🎒","color":"#ffb703",
+"intro":"Conoce las cosas que usas en la escuela y aprende a decir qué es cada una.",
+"w":[["book","libro","📕"],["pencil","lápiz","✏️"],["pen","pluma","🖊️"],["backpack","mochila","🎒"],["notebook","cuaderno","📓"],["scissors","tijeras","✂️"],["ruler","regla","📏"],["crayon","crayola","🖍️"],["chair","silla","🪑"],["teacher","maestra","👩‍🏫"]],
+"f":[["What's this?","¿Qué es esto?"],["It's a pencil.","Es un lápiz."],["Open your book, please.","Abre tu libro, por favor."]],
+"cuento":{"t":"¿Dónde está mi lápiz?","p":[["Alex","👦"],["Teacher","👩‍🏫"]],"fondo":"salon","l":[[1,"Good morning, class!","¡Buenos días, clase!"],[0,"Good morning, teacher!","¡Buenos días, maestra!"],[1,"Open your notebook, please.","Abre tu cuaderno, por favor."],[0,"Oh no! Where is my pencil?","¡Ay, no! ¿Dónde está mi lápiz?"],[1,"It's in your backpack!","¡Está en tu mochila!"],[0,"Yes! Thank you, teacher!","¡Sí! ¡Gracias, maestra!"]]}},
+
+{"n":5,"t":"My family","es":"Mi familia","ico":"👨‍👩‍👦","color":"#e76f51",
+"intro":"Aprende a presentar a tu familia en inglés.",
+"w":[["mom","mamá","👩"],["dad","papá","👨"],["brother","hermano","👦"],["sister","hermana","👧"],["baby","bebé","👶"],["grandma","abuela","👵"],["grandpa","abuelo","👴"],["family","familia","👨‍👩‍👧‍👦"],["love","amor","❤️"]],
+"f":[["This is my mom.","Ella es mi mamá."],["This is my dad.","Él es mi papá."],["I love my family.","Quiero mucho a mi familia."]],
+"cuento":{"t":"La foto de familia","p":[["Lily","👧"],["Alex","👦"]],"fondo":"casa","l":[[0,"Who is that?","¿Quién es?"],[1,"This is my dad. And this is my mom.","Él es mi papá. Y ella es mi mamá."],[0,"Who is the baby?","¿Quién es el bebé?"],[1,"That's me!","¡Soy yo!"],[0,"Ha ha! And who is she?","¡Ja, ja! ¿Y ella quién es?"],[1,"My grandma. I love my family!","Mi abuela. ¡Quiero mucho a mi familia!"]]}},
+
+{"n":6,"t":"Animals","es":"Los animales","ico":"🦁","color":"#2a9d8f",
+"intro":"Vamos al zoológico y a la granja a conocer a los animales en inglés.",
+"w":[["dog","perro","🐶"],["cat","gato","🐱"],["bird","pájaro","🐦"],["fish","pez","🐟"],["horse","caballo","🐴"],["cow","vaca","🐮"],["pig","cerdo","🐷"],["lion","león","🦁"],["monkey","mono","🐵"],["elephant","elefante","🐘"]],
+"f":[["I have a dog.","Tengo un perro."],["The lion is big.","El león es grande."],["The fish is small.","El pez es pequeño."]],
+"cuento":{"t":"Un día en el zoológico","p":[["Alex","👦"],["Lily","👧"]],"fondo":"zoo","l":[[0,"Look! A lion!","¡Mira! ¡Un león!"],[1,"Wow! The lion is big!","¡Guau! ¡El león es grande!"],[0,"And look at the monkey!","¡Y mira al mono!"],[1,"Ha ha! The monkey is funny!","¡Ja, ja! ¡El mono es chistoso!"],[0,"I like elephants. Do you like elephants?","Me gustan los elefantes. ¿A ti te gustan?"],[1,"Yes! I like elephants too!","¡Sí! ¡A mí también!"]]}},
+
+{"n":7,"t":"Food","es":"La comida","ico":"🍎","color":"#d62828",
+"intro":"Aprende a decir qué comida te gusta y cuál no.",
+"w":[["apple","manzana","🍎"],["banana","plátano","🍌"],["milk","leche","🥛"],["water","agua","💧"],["bread","pan","🍞"],["egg","huevo","🥚"],["pizza","pizza","🍕"],["cake","pastel","🎂"],["ice cream","helado","🍦"],["juice","jugo","🧃"]],
+"f":[["I like pizza.","Me gusta la pizza."],["I don't like eggs.","No me gustan los huevos."],["I'm hungry!","¡Tengo hambre!"]],
+"cuento":{"t":"La hora de la comida","p":[["Alex","👦"],["Mom","👩"]],"fondo":"cocina","l":[[0,"Mom, I'm hungry!","¡Mamá, tengo hambre!"],[1,"Do you want an apple?","¿Quieres una manzana?"],[0,"No, thank you. I want pizza!","No, gracias. ¡Quiero pizza!"],[1,"Pizza is for Friday. Here's a banana and milk.","La pizza es para el viernes. Aquí tienes un plátano y leche."],[0,"OK. I like bananas!","Está bien. ¡Me gustan los plátanos!"],[1,"Good boy!","¡Muy bien!"]]}},
+
+{"n":8,"t":"Clothes","es":"La ropa","ico":"👕","color":"#4361ee",
+"intro":"Aprende los nombres de la ropa y a decir qué traes puesto.",
+"w":[["shirt","playera","👕"],["pants","pantalón","👖"],["dress","vestido","👗"],["shoes","zapatos","👟"],["cap","gorra","🧢"],["jacket","chamarra","🧥"],["socks","calcetines","🧦"],["glasses","lentes","👓"],["boots","botas","🥾"]],
+"f":[["I'm wearing a red shirt.","Traigo una playera roja."],["Put on your jacket.","Ponte la chamarra."],["Where are my shoes?","¿Dónde están mis zapatos?"]],
+"cuento":{"t":"Listos para salir","p":[["Dad","👨"],["Alex","👦"]],"fondo":"casa","l":[[0,"Alex, it's cold. Put on your jacket.","Alex, hace frío. Ponte la chamarra."],[1,"OK, Dad. Where are my shoes?","Sí, papá. ¿Dónde están mis zapatos?"],[0,"They're under the bed.","Están debajo de la cama."],[1,"Got them! And my blue cap!","¡Ya los tengo! ¡Y mi gorra azul!"],[0,"Very good. Let's go!","Muy bien. ¡Vámonos!"]]}},
+
+{"n":9,"t":"The weather","es":"El clima","ico":"🌦️","color":"#219ebc",
+"intro":"Aprende a decir cómo está el clima: si hace sol, si llueve o si hace frío.",
+"w":[["sunny","soleado","☀️"],["rainy","lluvioso","🌧️"],["cloudy","nublado","☁️"],["windy","con viento","🌬️"],["snowy","con nieve","❄️"],["hot","calor","🥵"],["cold","frío","🥶"],["rainbow","arcoíris","🌈"],["umbrella","paraguas","☂️"]],
+"f":[["How's the weather?","¿Cómo está el clima?"],["It's sunny today.","Hoy está soleado."],["It's raining!","¡Está lloviendo!"]],
+"cuento":{"t":"¡Está lloviendo!","p":[["Lily","👧"],["Alex","👦"]],"fondo":"parque","l":[[0,"How's the weather today?","¿Cómo está el clima hoy?"],[1,"It's sunny! Let's play outside!","¡Está soleado! ¡Vamos a jugar afuera!"],[0,"Oh no, look! It's cloudy now.","¡Ay, no, mira! Ahora está nublado."],[1,"And it's raining!","¡Y está lloviendo!"],[0,"Here, take my umbrella!","¡Toma, usa mi paraguas!"],[1,"Thank you! Look, a rainbow!","¡Gracias! ¡Mira, un arcoíris!"]]}},
+
+{"n":10,"t":"Days of the week","es":"Los días de la semana","ico":"📅","color":"#f77f00",
+"intro":"Aprende los siete días de la semana y qué haces cada día.",
+"w":[["Monday","lunes","1️⃣"],["Tuesday","martes","2️⃣"],["Wednesday","miércoles","3️⃣"],["Thursday","jueves","4️⃣"],["Friday","viernes","5️⃣"],["Saturday","sábado","6️⃣"],["Sunday","domingo","7️⃣"],["today","hoy","📍"],["school","escuela","🏫"]],
+"f":[["Today is Monday.","Hoy es lunes."],["I go to school on Monday.","Voy a la escuela el lunes."],["I play on Saturday.","Juego el sábado."]],
+"cuento":{"t":"Mi semana","p":[["Alex","👦"],["Toby","🐶"]],"fondo":"casa","l":[[1,"Woof! What day is today?","¡Guau! ¿Qué día es hoy?"],[0,"Today is Friday!","¡Hoy es viernes!"],[1,"Do you go to school today?","¿Vas a la escuela hoy?"],[0,"Yes. I go to school from Monday to Friday.","Sí. Voy a la escuela de lunes a viernes."],[1,"And Saturday?","¿Y el sábado?"],[0,"On Saturday I play with you, Toby!","¡El sábado juego contigo, Toby!"]]}},
+
+{"n":11,"t":"My body","es":"Mi cuerpo","ico":"🙋","color":"#e5383b",
+"intro":"Aprende las partes del cuerpo jugando a tocarte la cabeza, los ojos y las manos.",
+"w":[["head","cabeza","🧑"],["eyes","ojos","👀"],["ears","orejas","👂"],["nose","nariz","👃"],["mouth","boca","👄"],["hands","manos","✋"],["feet","pies","🦶"],["legs","piernas","🦵"],["arms","brazos","💪"]],
+"f":[["Touch your nose!","¡Tócate la nariz!"],["Clap your hands!","¡Aplaude!"],["I have two eyes.","Tengo dos ojos."]],
+"cuento":{"t":"Simón dice","p":[["Teacher","👩‍🏫"],["Alex","👦"]],"fondo":"salon","l":[[0,"Let's play! Touch your head!","¡A jugar! ¡Tócate la cabeza!"],[1,"Head!","¡Cabeza!"],[0,"Touch your nose!","¡Tócate la nariz!"],[1,"Nose!","¡Nariz!"],[0,"Clap your hands!","¡Aplaude!"],[1,"Clap, clap, clap! This is fun!","¡Plas, plas, plas! ¡Qué divertido!"]]}},
+
+{"n":12,"t":"I can!","es":"¡Yo puedo!","ico":"🏃","color":"#06a77d",
+"intro":"Aprende acciones y a decir lo que puedes hacer: correr, saltar, nadar y más.",
+"w":[["run","correr","🏃"],["jump","saltar","🤸"],["swim","nadar","🏊"],["dance","bailar","💃"],["sing","cantar","🎤"],["draw","dibujar","🎨"],["read","leer","📖"],["play soccer","jugar fútbol","⚽"],["sleep","dormir","😴"],["eat","comer","🍽️"]],
+"f":[["I can run fast!","¡Puedo correr rápido!"],["Can you swim?","¿Sabes nadar?"],["Yes, I can!","¡Sí puedo!"]],
+"cuento":{"t":"La carrera","p":[["Lily","👧"],["Alex","👦"]],"fondo":"parque","l":[[0,"Can you run fast?","¿Puedes correr rápido?"],[1,"Yes, I can! Let's run!","¡Sí puedo! ¡A correr!"],[0,"One, two, three, go!","¡Uno, dos, tres, ya!"],[1,"I can jump too! Look!","¡También puedo saltar! ¡Mira!"],[0,"Wow! Can you swim?","¡Guau! ¿Sabes nadar?"],[1,"No, I can't. But I can play soccer!","No. ¡Pero sé jugar fútbol!"]]}}
+]}

@@ -1,0 +1,8 @@
+{
+  "adulto": ["data/nivel-1.json", "data/nivel-2.json"],
+  "nino": ["data/ninos-1.json"],
+  "proximos": [
+    {"nivel": 3, "titulo": "Nivel 3", "libro": "Touchstone 3"},
+    {"nivel": 4, "titulo": "Nivel 4", "libro": "Touchstone 4"}
+  ]
+}

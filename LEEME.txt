@@ -1,0 +1,42 @@
+INGLÉS PASO A PASO — cómo publicar e instalar la app
+=====================================================
+
+1. CREA EL REPOSITORIO
+   - Entra a github.com e inicia sesión.
+   - Arriba a la derecha toca "+" → "New repository".
+   - Nombre: ingles-app · Marca "Public" · "Create repository".
+
+2. SUBE LOS ARCHIVOS
+   - Descomprime el .zip en tu computadora.
+   - En el repositorio nuevo toca el enlace "uploading an existing file".
+   - Abre la carpeta descomprimida, selecciona TODO lo que hay adentro
+     (index.html, sw.js, manifest.webmanifest y las carpetas data, fonts, icons, js, vendor)
+     y arrástralo a la página de GitHub. Usa Chrome o Edge en la computadora.
+   - Abajo toca "Commit changes" y espera a que termine.
+
+3. ACTIVA LA PÁGINA
+   - En el repositorio ve a "Settings" → "Pages" (menú izquierdo).
+   - En "Branch" elige "main" y "/ (root)" → "Save".
+   - Espera 1 o 2 minutos y recarga. Arriba aparece tu enlace:
+     https://alexreyna84.github.io/ingles-app/
+
+4. INSTALA LA APP
+   - Android (Chrome): abre el enlace → menú ⋮ → "Instalar app".
+   - iPhone (Safari): abre el enlace → botón Compartir → "Agregar a pantalla de inicio".
+   - Laptop (Chrome o Edge): abre el enlace → ícono de instalar en la barra de direcciones.
+   - Ábrela una vez con internet: desde ahí ya funciona sin conexión.
+
+5. GUARDA TU AVANCE EN LA NUBE
+   - En la app toca ⚙ → "Iniciar sesión con Google".
+   - Usa la misma cuenta en todos tus dispositivos.
+   - Sin internet la app sigue funcionando y guarda en el teléfono;
+     cuando vuelve la conexión, sube el avance sola.
+
+AGREGAR NIVELES NUEVOS
+   - Claude te manda un archivo como nivel-3.json.
+   - En la app: ⚙ → "Importar nivel" → elige el archivo. Listo, sin tocar GitHub.
+
+ACTUALIZAR LA APP
+   - Cuando Claude te mande archivos nuevos, súbelos igual que en el paso 2
+     (GitHub reemplaza los que tengan el mismo nombre).
+   - Al abrir la app aparecerá "Hay una versión nueva" → "Actualizar".

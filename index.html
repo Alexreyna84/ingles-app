@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inglés paso a paso</title>
+<meta name="description" content="Clases de inglés para adultos y niños, explicadas en español. Funciona sin internet.">
+<meta name="theme-color" content="#0e3b43">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Inglés">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+@font-face{font-family:Lexend;src:url(fonts/lexend-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Lexend;src:url(fonts/lexend-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Lexend;src:url(fonts/lexend-latin-800-normal.woff2) format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:Baloo;src:url(fonts/baloo-2-latin-600-normal.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:Baloo;src:url(fonts/baloo-2-latin-800-normal.woff2) format("woff2");font-weight:700 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1518);--ink:light-dark(#10222a,#eaf3f4);--mut:light-dark(#56676e,#9fb3b8);--line:light-dark(#e2e8ea,#21363c);--card:light-dark(#f2f6f7,#11232a);--top:#0e3b43;--top2:#cfe3e6;--coral:#ff6b4a;--sun:#ffc23c;--ok:#22a861;--bad:#e5484d;--lv:#ff6b4a;--f:Lexend,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+[data-modo=nino]{color-scheme:light;--bg:#fff9ec;--ink:#1d2a5b;--mut:#5b648c;--line:#f0e2c4;--card:#ffffff;--top:#3a5bff;--top2:#dfe5ff;--f:Baloo,"Comic Sans MS",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+[data-modo=nino] body{font-size:18px}
+h1,h2,h3{line-height:1.08;margin:0 0 .35em;font-weight:800;letter-spacing:-.01em}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:14px;min-height:44px;padding:8px 16px;font-weight:600;background:var(--card);color:var(--ink)}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right))}
+@media(min-width:700px){.wrap{padding:0 40px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* barra superior */
+.top{background:var(--top);color:#fff;position:sticky;top:0;z-index:20;padding-top:env(safe-area-inset-top)}
+.top .wrap{display:flex;align-items:center;gap:10px;min-height:62px;padding-block:8px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;margin-right:auto}
+.logo i{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--sun);color:#0e3b43;font-style:normal;font-weight:800}
+.pill{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border-radius:999px;padding:6px 12px;font-weight:600;font-size:15px;white-space:nowrap}
+.pill b{color:var(--sun)}
+.modo{background:var(--sun);color:#10222a;white-space:nowrap}
+.gear{background:rgba(255,255,255,.14);color:#fff;width:44px;padding:0;font-size:20px}
+.gear{position:relative}.sync{position:absolute;top:7px;right:7px;width:10px;height:10px;border-radius:50%;background:#9aa;border:2px solid var(--top)}
+.sync.on{background:#3ddc84}.sync.off{background:#ffb020}
+.top .sm{display:none}
+@media(max-width:640px){.top .lg{display:none}.top .sm{display:inline}.logo{font-size:17px}}
+.upd{background:var(--sun);color:#10222a;text-align:center;padding:8px 16px;font-weight:700}
+.upd button{background:#10222a;color:#fff;margin-left:10px;min-height:36px}
+</style>
+</head>
+<body>
+<div class="upd" id="upd" hidden>Hay una versión nueva de la app. <button id="updBtn">Actualizar</button></div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio"><i>Aa</i><span class="lg">Inglés paso a paso</span><span class="sm">Inglés</span></a>
+    <span class="pill" title="Puntos"><b id="xp">0</b><span class="lg"> XP</span><span class="sm">XP</span></span>
+    <button class="modo" id="modoBtn"></button>
+    <button class="gear" id="gearBtn" aria-label="Ajustes y cuenta">⚙<span class="sync" id="syncDot"></span></button>
+  </div>
+</header>
+<main id="view"><section style="padding:60px 0"><div class="wrap"><h1>Inglés paso a paso</h1><p id="loadMsg">Cargando tus clases…</p></div></section></main>
+<div id="sheet" hidden></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/firebase-config.js"></script>
+<script src="vendor/firebase-app-compat.js" defer></script>
+<script src="vendor/firebase-auth-compat.js" defer></script>
+<script src="vendor/firebase-firestore-compat.js" defer></script>
+<link rel="stylesheet" href="js/app.css">
+<script src="js/app.js" defer></script>
+</body>
+</html>
