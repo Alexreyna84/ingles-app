@@ -1,6 +1,6 @@
 /* Guarda la app en el dispositivo para que funcione sin internet y sin gastar datos.
    Cambia VERSION en cada actualización: así el teléfono sabe que hay archivos nuevos. */
-const VERSION = 'ingles-v2';
+const VERSION = 'ingles-v3';
 const ASSETS = [
   './', 'index.html', 'js/app.js', 'js/app.css', 'js/firebase-config.js', 'manifest.webmanifest',
   'vendor/firebase-app-compat.js', 'vendor/firebase-auth-compat.js', 'vendor/firebase-firestore-compat.js',
