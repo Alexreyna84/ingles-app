@@ -315,3 +315,44 @@
 .tok.bad{background:var(--bad);border-color:var(--bad);color:#fff;text-decoration:line-through}
 .tok.shake,.shake{animation:shake2 .35s}
 @keyframes shake2{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+
+/* ---------- 1.3: diccionario, errores, maestro, mis palabras ---------- */
+.tw{cursor:pointer;border-radius:4px;transition:background .15s}
+.tw:hover{background:light-dark(#fff1c2,#3a3110)}
+.tw.sel{background:var(--sun);color:#10222a}
+.wpop{position:fixed;z-index:70;background:var(--bg);color:var(--ink);border:2px solid var(--sun);border-radius:16px;padding:10px 12px;box-shadow:0 12px 30px rgba(0,0,0,.25);display:grid;gap:4px}
+.wp1{display:flex;align-items:center;gap:8px}.wp1 b{font-size:20px;margin-right:auto}
+.wpx{min-height:36px;width:36px;padding:0;background:var(--card)}
+.wp2{font-size:17px;font-weight:600}
+.wpop small{color:var(--mut)}.wpop .wp3{color:var(--ok)}
+.tip{color:var(--mut);font-size:14px;margin:8px 0 0}
+.es1{display:none;font-style:normal;color:var(--mut);font-size:15px;line-height:1.4;font-weight:400}
+.showes .es1{display:block}
+.esb{background:transparent;border:2px solid var(--line);min-height:40px;font-size:14px}
+.errx{display:grid;gap:8px;margin:8px 0}
+.errx>div{display:grid;gap:4px;background:light-dark(#fff4f2,#2a1714);border-left:5px solid var(--bad);border-radius:12px;padding:10px 12px;font-weight:600}
+.errx .x{color:var(--bad)}.errx .v{color:var(--ok)}
+.errx small{color:var(--ink);font-weight:400;font-size:15px}
+.errx u{text-decoration:none;border-radius:4px;padding:0 3px}
+.errx u.bw{background:var(--bad);color:#fff}.errx u.gw{color:var(--ok)}
+.why{background:var(--bg);border-radius:12px;padding:8px 12px;margin:6px 0}
+ul.hl{margin:6px 0;padding-left:20px;color:var(--bad)}
+.fbx .fb{margin-top:10px}
+.tch{background:var(--card);border-radius:22px;padding:clamp(16px,3vw,24px);display:grid;gap:12px}
+.tch-top{display:flex;align-items:center;gap:12px}
+.tch-av{width:52px;height:52px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-size:28px;flex:none}
+.tch-top div{flex:1}.tch-top small{display:block;color:var(--mut);font-size:13px}.tch-top b{font-size:clamp(19px,2.6vw,24px)}
+.tch-n{color:var(--mut);font-weight:600;font-size:14px}
+.tch-sub{background:#10222a;color:#fff;border-radius:14px;padding:12px 16px;min-height:56px;font-size:17px;line-height:1.4}
+.tch-sub .enl{color:var(--sun);font-size:19px}
+.tch-sub .tw:hover{background:rgba(255,255,255,.15)}
+.tch-ctrl{border-radius:14px}
+.tch-mini{display:grid;gap:8px;margin:6px 0 14px}
+.ex.hl{outline:3px solid var(--sun);background:light-dark(#fff8e1,#2a2410)}
+.stats2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.stats2 div{background:var(--card);border-radius:18px;padding:14px 16px}
+.stats2 b{display:block;font-size:clamp(26px,4vw,36px);color:var(--coral);line-height:1.1}
+.stats2 span{color:var(--mut);font-size:14px}
+@media(max-width:700px){.stats2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+span.tw{display:inline!important;color:inherit!important;font-size:inherit!important;font-weight:inherit!important;margin:0!important;opacity:1!important}
+span.tw.sel{background:var(--sun)!important;color:#10222a!important}

@@ -1,10 +1,10 @@
 /* Guarda la app en el dispositivo para que funcione sin internet y sin gastar datos.
    Cambia VERSION en cada actualización: así el teléfono sabe que hay archivos nuevos. */
-const VERSION = 'ingles-v3';
+const VERSION = 'ingles-v4';
 const ASSETS = [
   './', 'index.html', 'js/app.js', 'js/app.css', 'js/firebase-config.js', 'manifest.webmanifest',
   'vendor/firebase-app-compat.js', 'vendor/firebase-auth-compat.js', 'vendor/firebase-firestore-compat.js',
-  'data/niveles.json', 'data/nivel-1.json', 'data/nivel-2.json', 'data/ninos-1.json',
+  'data/niveles.json', 'data/diccionario.json', 'data/nivel-1.json', 'data/nivel-2.json', 'data/ninos-1.json',
   'fonts/lexend-latin-400-normal.woff2', 'fonts/lexend-latin-600-normal.woff2', 'fonts/lexend-latin-800-normal.woff2',
   'fonts/baloo-2-latin-600-normal.woff2', 'fonts/baloo-2-latin-800-normal.woff2',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-180.png'
