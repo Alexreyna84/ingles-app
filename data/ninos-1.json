@@ -17,7 +17,7 @@
 "intro":"Aprende los colores y a decir de qué color son las cosas.",
 "w":[["red","rojo","🔴"],["blue","azul","🔵"],["yellow","amarillo","🟡"],["green","verde","🟢"],["orange","naranja","🟠"],["purple","morado","🟣"],["pink","rosa","🩷"],["black","negro","⚫"],["white","blanco","⚪"],["brown","café","🟤"]],
 "f":[["What color is it?","¿De qué color es?"],["It's red.","Es rojo."],["My favorite color is blue.","Mi color favorito es el azul."]],
-"cuento":{"t":"El arcoíris","p":[["Alex","👦"],["Toby","🐶"]],"fondo":"parque","l":[[0,"Look, Toby! A rainbow!","¡Mira, Toby! ¡Un arcoíris!"],[1,"Woof! What colors?","¡Guau! ¿Qué colores?"],[0,"Red, orange, yellow, green, blue, purple!","¡Rojo, naranja, amarillo, verde, azul, morado!"],[1,"What's your favorite color?","¿Cuál es tu color favorito?"],[0,"My favorite color is blue. And you?","Mi favorito es el azul. ¿Y el tuyo?"],[1,"Brown! Like me!","¡El café! ¡Como yo!"]]}},
+"cuento":{"t":"El arcoíris","p":[["Alex","👦"],["Buddy","🐶"]],"fondo":"parque","l":[[0,"Look, Buddy! A rainbow!","¡Mira, Buddy! ¡Un arcoíris!"],[1,"Woof! What colors?","¡Guau! ¿Qué colores?"],[0,"Red, orange, yellow, green, blue, purple!","¡Rojo, naranja, amarillo, verde, azul, morado!"],[1,"What's your favorite color?","¿Cuál es tu color favorito?"],[0,"My favorite color is blue. And you?","Mi favorito es el azul. ¿Y el tuyo?"],[1,"Brown! Like me!","¡El café! ¡Como yo!"]]}},
 
 {"n":4,"t":"My classroom","es":"Mi salón","ico":"🎒","color":"#ffb703",
 "intro":"Conoce las cosas que usas en la escuela y aprende a decir qué es cada una.",
@@ -56,18 +56,18 @@
 "cuento":{"t":"¡Está lloviendo!","p":[["Lily","👧"],["Alex","👦"]],"fondo":"parque","l":[[0,"How's the weather today?","¿Cómo está el clima hoy?"],[1,"It's sunny! Let's play outside!","¡Está soleado! ¡Vamos a jugar afuera!"],[0,"Oh no, look! It's cloudy now.","¡Ay, no, mira! Ahora está nublado."],[1,"And it's raining!","¡Y está lloviendo!"],[0,"Here, take my umbrella!","¡Toma, usa mi paraguas!"],[1,"Thank you! Look, a rainbow!","¡Gracias! ¡Mira, un arcoíris!"]]}},
 
 {"n":10,"t":"Days of the week","es":"Los días de la semana","ico":"📅","color":"#f77f00",
-"intro":"Aprende los siete días de la semana y qué haces cada día.",
-"w":[["Monday","lunes","1️⃣"],["Tuesday","martes","2️⃣"],["Wednesday","miércoles","3️⃣"],["Thursday","jueves","4️⃣"],["Friday","viernes","5️⃣"],["Saturday","sábado","6️⃣"],["Sunday","domingo","7️⃣"],["today","hoy","📍"],["school","escuela","🏫"]],
+"intro":"Aprende los siete días de la semana en inglés. Cada día tiene su dibujo.",
+"w":[["Monday","lunes","🌙"],["Tuesday","martes","🎨"],["Wednesday","miércoles","📚"],["Thursday","jueves","🎵"],["Friday","viernes","🍕"],["Saturday","sábado","⚽"],["Sunday","domingo","😴"],["today","hoy","📍"],["school","escuela","🏫"]],
 "f":[["Today is Monday.","Hoy es lunes."],["I go to school on Monday.","Voy a la escuela el lunes."],["I play on Saturday.","Juego el sábado."]],
-"cuento":{"t":"Mi semana","p":[["Alex","👦"],["Toby","🐶"]],"fondo":"casa","l":[[1,"Woof! What day is today?","¡Guau! ¿Qué día es hoy?"],[0,"Today is Friday!","¡Hoy es viernes!"],[1,"Do you go to school today?","¿Vas a la escuela hoy?"],[0,"Yes. I go to school from Monday to Friday.","Sí. Voy a la escuela de lunes a viernes."],[1,"And Saturday?","¿Y el sábado?"],[0,"On Saturday I play with you, Toby!","¡El sábado juego contigo, Toby!"]]}},
+"cuento":{"t":"Mi semana","p":[["Alex","👦"],["Buddy","🐶"]],"fondo":"casa","l":[[1,"Woof! What day is today?","¡Guau! ¿Qué día es hoy?"],[0,"Today is Friday!","¡Hoy es viernes!"],[1,"Do you go to school today?","¿Vas a la escuela hoy?"],[0,"Yes. I go to school from Monday to Friday.","Sí. Voy a la escuela de lunes a viernes."],[1,"And Saturday?","¿Y el sábado?"],[0,"On Saturday I play with you, Buddy!","¡El sábado juego contigo, Buddy!"]]}},
 
-{"n":11,"t":"My body","es":"Mi cuerpo","ico":"🙋","color":"#e5383b",
+{"n":11,"t":"My body","simon":"touch your {w}!","es":"Mi cuerpo","ico":"🙋","color":"#e5383b",
 "intro":"Aprende las partes del cuerpo jugando a tocarte la cabeza, los ojos y las manos.",
 "w":[["head","cabeza","🧑"],["eyes","ojos","👀"],["ears","orejas","👂"],["nose","nariz","👃"],["mouth","boca","👄"],["hands","manos","✋"],["feet","pies","🦶"],["legs","piernas","🦵"],["arms","brazos","💪"]],
 "f":[["Touch your nose!","¡Tócate la nariz!"],["Clap your hands!","¡Aplaude!"],["I have two eyes.","Tengo dos ojos."]],
 "cuento":{"t":"Simón dice","p":[["Teacher","👩‍🏫"],["Alex","👦"]],"fondo":"salon","l":[[0,"Let's play! Touch your head!","¡A jugar! ¡Tócate la cabeza!"],[1,"Head!","¡Cabeza!"],[0,"Touch your nose!","¡Tócate la nariz!"],[1,"Nose!","¡Nariz!"],[0,"Clap your hands!","¡Aplaude!"],[1,"Clap, clap, clap! This is fun!","¡Plas, plas, plas! ¡Qué divertido!"]]}},
 
-{"n":12,"t":"I can!","es":"¡Yo puedo!","ico":"🏃","color":"#06a77d",
+{"n":12,"t":"I can!","simon":"{w}!","es":"¡Yo puedo!","ico":"🏃","color":"#06a77d",
 "intro":"Aprende acciones y a decir lo que puedes hacer: correr, saltar, nadar y más.",
 "w":[["run","correr","🏃"],["jump","saltar","🤸"],["swim","nadar","🏊"],["dance","bailar","💃"],["sing","cantar","🎤"],["draw","dibujar","🎨"],["read","leer","📖"],["play soccer","jugar fútbol","⚽"],["sleep","dormir","😴"],["eat","comer","🍽️"]],
 "f":[["I can run fast!","¡Puedo correr rápido!"],["Can you swim?","¿Sabes nadar?"],["Yes, I can!","¡Sí puedo!"]],

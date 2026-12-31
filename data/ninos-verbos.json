@@ -1,0 +1,24 @@
+{
+"id":"kv","modo":"nino","nivel":90,"titulo":"¡Acción! Los verbos","libro":"Verbos con dibujos","color":"#ff8a00",
+"lecciones":[
+{"n":1,"t":"Let's move!","es":"¡A moverse!","ico":"🏃","color":"#ff8a00","verbos":1,"simon":"{w}!",
+"intro":"Vamos a aprender verbos. Un verbo es algo que haces, como correr o saltar.",
+"w":[["run","correr","🏃"],["walk","caminar","🚶"],["jump","saltar","🤸"],["dance","bailar","💃"],["swim","nadar","🏊"],["climb","trepar","🧗"],["fly","volar","🐦"],["stop","parar","🛑"]],
+"f":[["Let's run!","¡Vamos a correr!"],["I can jump!","¡Puedo saltar!"],["Stop, please!","¡Alto, por favor!"]],
+"cuento":{"t":"Un día en el parque","p":[["Alex","👦"],["Lily","👧"]],"fondo":"parque","l":[[0,"Let's run, Lily!","¡Vamos a correr, Lily!"],[1,"Yes! I can run fast!","¡Sí! ¡Puedo correr rápido!"],[0,"Look! The bird can fly!","¡Mira! ¡El pájaro puede volar!"],[1,"I can't fly. But I can jump!","Yo no puedo volar. ¡Pero puedo saltar!"],[0,"Stop! Buddy wants to dance!","¡Alto! ¡Buddy quiere bailar!"],[1,"Dance, Buddy, dance!","¡Baila, Buddy, baila!"]]}},
+{"n":2,"t":"At home","es":"En casa","ico":"🏠","color":"#2f7ea0","verbos":1,"simon":"{w}!",
+"intro":"Ahora vas a aprender lo que haces en tu casa todos los días.",
+"w":[["eat","comer","🍽️"],["drink","beber","🥤"],["sleep","dormir","😴"],["cook","cocinar","🍳"],["wash","lavar","🧼"],["clean","limpiar","🧹"],["open","abrir","🔓"],["close","cerrar","🔒"]],
+"f":[["I eat an apple.","Como una manzana."],["Open the door!","¡Abre la puerta!"],["Wash your hands!","¡Lávate las manos!"]],
+"cuento":{"t":"¡A cenar!","p":[["Mom","👩"],["Alex","👦"]],"fondo":"cocina","l":[[0,"Alex, wash your hands!","¡Alex, lávate las manos!"],[1,"OK, Mom! Can I cook with you?","¡Sí, mamá! ¿Puedo cocinar contigo?"],[0,"Yes! Open the milk, please.","¡Sí! Abre la leche, por favor."],[1,"Now let's eat!","¡Ahora vamos a comer!"],[0,"Drink your milk, Alex.","Tómate tu leche, Alex."],[1,"Thank you, Mom. Now I want to sleep!","Gracias, mamá. ¡Ahora quiero dormir!"]]}},
+{"n":3,"t":"At school","es":"En la escuela","ico":"🏫","color":"#06a77d","verbos":1,"simon":"{w}!",
+"intro":"Estos verbos te sirven en la escuela: leer, escribir, dibujar y más.",
+"w":[["read","leer","📖"],["write","escribir","✏️"],["draw","dibujar","🎨"],["listen","escuchar","👂"],["look","mirar","👀"],["sing","cantar","🎤"],["count","contar","🔢"],["sit down","sentarse","🪑"]],
+"f":[["Listen to me!","¡Escúchame!"],["I can write my name.","Puedo escribir mi nombre."],["Sit down, please.","Siéntate, por favor."]],
+"cuento":{"t":"La clase de hoy","p":[["Teacher","👩‍🏫"],["Lily","👧"]],"fondo":"salon","l":[[0,"Good morning! Sit down, please.","¡Buenos días! Siéntate, por favor."],[1,"Good morning, teacher!","¡Buenos días, maestra!"],[0,"Listen! Can you count to three?","¡Escucha! ¿Puedes contar hasta tres?"],[1,"One, two, three!","¡Uno, dos, tres!"],[0,"Very good! Now draw a cat.","¡Muy bien! Ahora dibuja un gato."],[1,"Look, teacher! My cat can sing!","¡Mire, maestra! ¡Mi gato sabe cantar!"]]}},
+{"n":4,"t":"Let's play!","es":"¡A jugar!","ico":"⚽","color":"#9b5de5","verbos":1,"simon":"{w}!",
+"intro":"Y ahora, los verbos para jugar con tus amigos.",
+"w":[["play","jugar","🎮"],["kick","patear","🦵"],["throw","aventar","🤾"],["catch","atrapar","🧤"],["hide","esconderse","🙈"],["find","encontrar","🔍"],["push","empujar","🛒"],["ride a bike","andar en bici","🚲"]],
+"f":[["Let's play!","¡Vamos a jugar!"],["Kick the ball!","¡Patea la pelota!"],["I can ride a bike.","Sé andar en bici."]],
+"cuento":{"t":"Las escondidas","p":[["Lily","👧"],["Alex","👦"]],"fondo":"parque","l":[[0,"Alex, let's play!","¡Alex, vamos a jugar!"],[1,"Yes! You hide, and I count.","¡Sí! Tú te escondes y yo cuento."],[0,"OK! Don't look!","¡Va! ¡No mires!"],[1,"One, two, three! Where are you?","¡Uno, dos, tres! ¿Dónde estás?"],[0,"You can't find me!","¡No me puedes encontrar!"],[1,"Buddy can find you! Good dog!","¡Buddy sí te encuentra! ¡Buen perro!"]]}}
+]}

@@ -1,0 +1,37 @@
+INSTRUCCIONES PARA CLAUDE: ARMAR LECCIONES PARA LA APP "INGLÉS PASO A PASO" (NIÑOS)
+
+Hola, Claude. Te doy un libro o una lista de temas. Quiero que lo conviertas en lecciones para el modo niños de mi app. Las va a usar un niño de 8 años que empieza desde cero. No soy programador: dame el archivo listo para subir y dime en español, paso por paso, qué hacer con él.
+
+CÓMO TRABAJAR
+1. Dime qué temas encontraste y propón las lecciones, de la más fácil a la más difícil.
+2. Pon todas las lecciones en UN solo archivo que se llame exactamente ninos-{{NIVEL}}.json, en minúsculas.
+3. Entrégamelo como archivo .json para descargar.
+4. Al final recuérdame: "Entra a tu repositorio de GitHub, abre la carpeta data, toca Add file → Upload files, arrastra el archivo y toca Commit changes. Nunca subas el PDF".
+
+REGLAS QUE NO SE ROMPEN
+- TODO EL CONTENIDO DEBE SER ORIGINAL. El repositorio es público. Usa el libro solo para saber los temas y las palabras. No copies cuentos, frases, ejercicios ni imágenes.
+- Los personajes son Alex, Lily, sus papás, la maestra y el perro Buddy. Sin personajes ni marcas con derechos de autor.
+- Frases muy cortas, alegres y correctas. Español mexicano.
+- El dibujo de cada palabra es un emoji que se entienda solo, y no se repite dentro de la lección.
+- El archivo es JSON válido: comillas dobles, sin comas de sobra, sin comentarios.
+
+FORMA DEL ARCHIVO
+{"modo": "nino", "nivel": {{NIVEL}}, "titulo": "título del nivel", "libro": "nombre del libro", "color": "#ff6b4a", "lecciones": [ ... ], "dic": {"palabra en inglés": "significado"}}
+
+LO QUE LLEVA CADA LECCIÓN
+- n: número. t: título en inglés. es: título en español. ico: un emoji. color: un color como "#2f7ea0".
+- intro: una o dos frases en español que la app dice en voz alta.
+- w: de 8 a 10 palabras como ["inglés","español","emoji"].
+- f: 3 frases como ["inglés","español"], de máximo 6 palabras.
+- cuento: t título en español, p los 2 personajes como ["Alex","👦"], fondo y l con 6 líneas como [0 o 1,"inglés","español"]. El fondo es uno de: salon, casa, cocina, calle, cafe, parque, tienda, zoo, fiesta, noche.
+- simon (opcional): solo si las palabras son acciones o partes del cuerpo. Es la orden del juego "Buddy dice", con {w} donde va la palabra. Por ejemplo "{w}!" o "touch your {w}!".
+- verbos (opcional): pon 1 si todas las palabras son acciones.
+
+ANTES DE ENTREGAR, REVISA
+- Que el JSON se pueda abrir sin errores.
+- Que no haya palabras ni dibujos repetidos en una lección.
+- Que cada cuento use palabras de su lección.
+La app también revisa el archivo. Si encuentra algo, te voy a pegar la lista de errores para que lo corrijas y me des el archivo completo otra vez.
+
+EJEMPLO REAL (copia la forma, no el contenido):
+{{EJEMPLO}}

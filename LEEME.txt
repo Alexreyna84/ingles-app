@@ -29,12 +29,20 @@ INGLÉS PASO A PASO — cómo publicar e instalar la app
 5. GUARDA TU AVANCE EN LA NUBE
    - En la app toca ⚙ → "Iniciar sesión con Google".
    - Usa la misma cuenta en todos tus dispositivos.
+   - Cada persona entra con su propia cuenta, para no mezclar avances.
    - Sin internet la app sigue funcionando y guarda en el teléfono;
      cuando vuelve la conexión, sube el avance sola.
 
 AGREGAR NIVELES NUEVOS
-   - Claude te manda un archivo como nivel-3.json.
-   - En la app: ⚙ → "Importar nivel" → elige el archivo. Listo, sin tocar GitHub.
+   - En la app: ⚙ → Niveles → "Instrucciones adultos" o "Instrucciones niños".
+   - En Claude: adjunta esas instrucciones y el PDF del libro. Claude te
+     regresa archivos como nivel-3-u1.json (adultos) o ninos-2.json (niños).
+   - En el repositorio abre la carpeta "data" → "Add file" → "Upload files",
+     arrastra esos archivos y toca "Commit changes".
+   - Espera unos 10 minutos y abre la app con wifi: el nivel aparece solo.
+     Para buscarlo en ese momento: ⚙ → Niveles → "Buscar niveles nuevos".
+   - Si un archivo trae errores, ahí mismo toca "Copiar los errores para Claude".
+   - NO subas los PDF de los libros: el repositorio es público.
 
 ACTUALIZAR LA APP
    - En el repositorio toca "Add file" → "Upload files".

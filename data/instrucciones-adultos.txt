@@ -1,0 +1,69 @@
+INSTRUCCIONES PARA CLAUDE: ARMAR CLASES PARA LA APP "INGLÉS PASO A PASO" (ADULTOS)
+
+Hola, Claude. Te doy el PDF de mi libro de inglés. Quiero que lo conviertas en clases para mi app. No soy programador: dame los archivos listos para subir y dime en español, paso por paso, qué hacer con ellos.
+
+CÓMO TRABAJAR
+1. Lee el libro y dime qué unidades encontraste y qué tema enseña cada una.
+2. Arma una unidad a la vez. Un archivo por unidad: nivel-{{NIVEL}}-u1.json, nivel-{{NIVEL}}-u2.json, etc. El nombre va exactamente así, en minúsculas. Si el libro corresponde a otro número de nivel, cambia el número en el nombre y en "nivel".
+3. Entrégame cada unidad como archivo .json para descargar. Al terminar una, sigue con la siguiente cuando te diga.
+4. Al final recuérdame: "Entra a tu repositorio de GitHub, abre la carpeta data, toca Add file → Upload files, arrastra los archivos y toca Commit changes. Nunca subas el PDF".
+
+REGLAS QUE NO SE ROMPEN
+- TODO EL CONTENIDO DEBE SER ORIGINAL. El repositorio es público. Usa el libro solo para saber qué temas, gramática y vocabulario enseña cada unidad. No copies textos, diálogos, ejercicios, imágenes ni ejemplos: inventa los tuyos.
+- Sin personajes ni marcas con derechos de autor.
+- Explicaciones en español mexicano, claras y cortas, para alguien que empieza. Ejemplos de la vida diaria y del trabajo, naturales y correctos.
+- Las explicaciones con voz ("voz") no leen lo que ya está en la pantalla: dicen el porqué, comparan con el español y ponen situaciones reales.
+- Todo lo que va en inglés lleva su traducción.
+- Cada respuesta incorrecta debe ser de verdad incorrecta. Si hay dos respuestas válidas, acepta las dos o cambia la pregunta.
+- El archivo es JSON válido: comillas dobles, sin comas de sobra, sin comentarios. Dentro de los textos usa ' para los apóstrofos y evita las comillas dobles.
+
+FORMA DEL ARCHIVO
+{"nivel": {{NIVEL}}, "titulo": "Nivel {{NIVEL}}", "libro": "nombre del libro", "color": "#2f7ea0", "unidad": { ... }, "dic": {"palabra en inglés": "significado"}}
+
+"dic" lleva las palabras de tus textos que un principiante quizá no conozca, en su forma base y en minúsculas.
+
+LO QUE LLEVA "unidad"
+- n: número de la unidad. t: título en inglés. es: título en español.
+- meta: 3 metas cortas en español.
+- g: gramática. t título, x explicación, r reglas (2 a 6), e ejemplos (mínimo 3) como ["inglés","español"].
+- v: vocabulario, de 10 a 15 palabras como ["inglés","español"]. Sin significados repetidos.
+- c: estrategia para platicar. t, x, e (mínimo 1 ejemplo).
+- d: diálogo principal. t título, p las 2 personas, l líneas como [0 o 1, "inglés", "español"], de 6 a 8 líneas.
+- dx: 2 diálogos extra con la misma forma.
+- q: examen, 6 a 8 preguntas como ["pregunta con ___", ["opción","opción","opción"], número de la correcta empezando en 0, "por qué"]. Varía la posición de la correcta.
+- s: 4 oraciones para ordenar, como ["inglés sin punto final","español"].
+- set: el escenario. Uno de: salon, casa, calle, cafe, oficina, parque, tienda, consultorio, fiesta, noche.
+- bip: exactamente 5 preguntas del robot, como [pregunta, español, patrón, [[ejemplo, español],[ejemplo, español]], [reacción, español]]. El patrón son palabras separadas por | de las que la respuesta debe traer al menos una. Déjalo vacío ("") si es pregunta de sí o no.
+- corta: la clase completa (abajo).
+
+LO QUE LLEVA "corta"
+- vx: una por cada palabra de v, en el mismo orden: ["emoji","frase corta que contiene la palabra tal cual","español"].
+- hoja: 5 secciones, normalmente idea, armador, tabla, pasos y errores. Todas llevan tipo, t, x y voz.
+  - idea: ej (3 ejemplos ["inglés","español"]) y metas (3).
+  - armador: grupos de botones [{"t":"Persona","o":["I","he"]}, ...] y res con TODAS las combinaciones: "0,1": ["oración","español","por qué"].
+  - tabla: filas como ["inglés","español","nota corta"].
+  - pasos: casos como {"q":"pregunta","pasos":[["¿Qué reviso?","respuesta"], ...]}.
+  - errores: ojo como ["incorrecto","correcto","por qué"].
+  - voz: líneas como ["lo que dice el maestro","acción","texto corto para la barra"]. Si la línea empieza con > se dice en inglés y el tercer texto es su traducción. Dentro de una línea en español, lo que va en inglés se pone entre {llaves}.
+  - acciones: hl:n resalta el elemento n empezando en 0. hl:n.m resalta el paso m del caso n (solo en pasos). hl:m resalta las metas. a:0,1 mueve el armador a esa combinación (solo en armador). Todas las líneas llevan acción.
+- g: práctica guiada, 5 preguntas. La primera es el ejemplo resuelto y debe ser de completar.
+- e: exactamente 5 ejercicios, en este orden:
+  1. Completar (5): ["Oración con [[respuesta|pista]]","español","por qué"]. Varias respuestas válidas: [[can't/cannot|can / not]]. Una plática de dos personas se separa con " ~ ", también en el español.
+  2. Contestar con pista (5): ["pregunta","español (dato)","pista",["respuesta","otra respuesta válida"],"ayuda"].
+  3. Encontrar el error (5): ["oración con error","la parte mala tal como aparece",["corrección","mala","mala"],"por qué","español"]. La primera opción es la correcta. La parte mala son palabras completas, sin puntuación pegada.
+  4. Diálogos: 1 o 2 pláticas {"p":["Kate","Tú"],"l":[...]}, con 5 respuestas a elegir en total. Línea normal: [0,"inglés","español"]. Respuesta a elegir: [1,[["correcta","español"],["mala","español","por qué está mal"],["mala","español","por qué está mal"]]].
+  5. Sobre ti (5): ["oración afirmativa","la misma en negativo","español"].
+- r: resumen, 4 o 5 líneas.
+- rp: 5 diapositivas: ["título",["punto"],[["inglés","español"]],["lo que dice el maestro",">ejemplo en inglés idéntico a uno de los de esta diapositiva"]].
+- rq: 5 preguntas rápidas con la misma forma que q.
+
+ANTES DE ENTREGAR, REVISA
+- Que el JSON se pueda abrir sin errores.
+- Que vx tenga tantas frases como v y que cada frase contenga su palabra exacta.
+- Que haya 5 ejercicios, con 5 preguntas cada uno, y 5 preguntas de Bip.
+- Que el armador tenga todas las combinaciones.
+- Que el inglés sea correcto y natural, y que ninguna respuesta buena quede marcada como mala.
+La app también revisa el archivo. Si encuentra algo, te voy a pegar la lista de errores para que lo corrijas y me des el archivo completo otra vez.
+
+EJEMPLO REAL DE UNA UNIDAD COMPLETA (copia la forma, no el contenido):
+{{EJEMPLO}}

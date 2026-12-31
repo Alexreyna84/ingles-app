@@ -1,0 +1,170 @@
+{
+"n1-u1":[
+["Hello! I'm Bip. What's your name?","¡Hola! Soy Bip. ¿Cómo te llamas?","name|i am|this is",[["I'm Laura.","Soy Laura."],["My name is Daniel.","Me llamo Daniel."]],["Nice to meet you!","¡Mucho gusto!"]],
+["How are you today?","¿Cómo estás hoy?","fine|good|great|ok|okay|tired|well|bad|happy|not",[["I'm fine, thanks.","Estoy bien, gracias."],["I'm good. How are you?","Estoy bien. ¿Y tú?"]],["I'm great, thank you!","¡Yo estoy muy bien, gracias!"]],
+["Are you a student?","¿Eres estudiante?","",[["Yes, I am.","Sí."],["No, I'm not.","No."]],["OK! I'm a teacher and a robot.","¡Va! Yo soy maestro y robot."]],
+["Are you from Mexico?","¿Eres de México?","",[["Yes, I am.","Sí."],["No, I'm not. I'm from Peru.","No. Soy de Perú."]],["Good to know!","¡Qué bueno saberlo!"]],
+["It's time to go. What do you say?","Ya es hora de irse. ¿Qué me dices?","bye|goodbye|see you|good night|nice|later|tomorrow|day",[["Goodbye! See you later.","¡Adiós! Nos vemos luego."],["Bye! Have a nice day.","¡Adiós! Que tengas buen día."]],["Bye! See you tomorrow!","¡Adiós! ¡Nos vemos mañana!"]]
+],
+"n1-u2":[
+["Look around you. What's this near you?","Mira a tu alrededor. ¿Qué tienes cerca?","(it|this|that|they|these|there) (is|are)|it|a |an ",[["It's a phone.","Es un teléfono."],["This is my bag.","Esta es mi bolsa."]],["Oh, nice!","¡Ah, qué bien!"]],
+["Where's your phone?","¿Dónde está tu teléfono?","in|on|under|next|here|it is|have|hand",[["It's on the table.","Está en la mesa."],["It's in my bag.","Está en mi bolsa."]],["Got it. I don't have a phone. I'm a robot!","Entendido. Yo no tengo teléfono. ¡Soy un robot!"]],
+["Are your keys on the table?","¿Tus llaves están en la mesa?","",[["Yes, they are.","Sí."],["No, they aren't. They're in my bag.","No. Están en mi bolsa."]],["Thank you!","¡Gracias!"]],
+["What's in your bag?","¿Qué traes en tu bolsa?","a |an |my |phone|keys|book|wallet|pen|money|nothing|there|have|the ",[["My wallet and my keys.","Mi cartera y mis llaves."],["There's a book and a pen.","Hay un libro y una pluma."]],["That's a lot of things!","¡Son muchas cosas!"]],
+["You don't know a word. What do you ask your teacher?","No sabes una palabra. ¿Qué le preguntas a tu maestro?","how|what|spell|say|mean|help|repeat",[["How do you spell that?","¿Cómo se deletrea eso?"],["What's this in English?","¿Cómo se dice esto en inglés?"]],["Great question! Ask me again and again.","¡Muy buena pregunta! Pregúntame las veces que quieras."]]
+],
+"n1-u3":[
+["Who's your favorite singer?","¿Quién es tu cantante favorito?","is|favorite|my|he|she|do not",[["My favorite singer is Juan Gabriel.","Mi cantante favorito es Juan Gabriel."],["It's Shakira.","Es Shakira."]],["Good music!","¡Buena música!"]],
+["What's your best friend like?","¿Cómo es tu mejor amigo?","is|nice|friendly|funny|smart|quiet|shy|fun|interesting|busy|tall",[["He's really funny.","Él es muy chistoso."],["She's friendly and smart.","Ella es amigable e inteligente."]],["Your friend sounds great!","¡Tu amigo suena muy bien!"]],
+["Is your boss nice?","¿Es amable tu jefe?","",[["Yes, she is.","Sí (ella)."],["No, he isn't. He's very strict.","No (él). Es muy estricto."]],["I see! I'm a nice robot.","¡Ya veo! Yo soy un robot amable."]],
+["Are your neighbors friendly?","¿Son amigables tus vecinos?","",[["Yes, they are.","Sí."],["No, they aren't. They're quiet.","No. Son callados."]],["OK, I understand.","Va, entiendo."]],
+["Tell me about you. What are you like?","Cuéntame de ti. ¿Cómo eres?","i am|i|shy|quiet|funny|smart|friendly|busy",[["I'm shy, but I'm fun.","Soy tímido, pero divertido."],["I'm friendly and a little quiet.","Soy amigable y un poco callado."]],["Thank you! Now I know you.","¡Gracias! Ahora ya te conozco."]]
+],
+"n1-u4":[
+["What do you do in the morning?","¿Qué haces en la mañana?","i |eat|get up|have|go|coffee|work|exercise|breakfast",[["I get up at six and drink coffee.","Me levanto a las seis y tomo café."],["I have breakfast with my family.","Desayuno con mi familia."]],["That's a good morning!","¡Esa es una buena mañana!"]],
+["Do you watch TV at night?","¿Ves la tele en la noche?","",[["Yes, I do.","Sí."],["No, I don't. I read.","No. Leo."]],["Interesting! I sleep at night.","¡Interesante! Yo duermo en la noche."]],
+["What time do you go to bed?","¿A qué hora te acuestas?","at|\\d|ten|eleven|nine|twelve|midnight|early|late|one",[["I go to bed at eleven.","Me acuesto a las once."],["At ten o'clock.","A las diez."]],["Don't go to bed too late!","¡No te acuestes muy tarde!"]],
+["Does your best friend work on Saturdays?","¿Tu mejor amigo trabaja los sábados?","",[["Yes, he does.","Sí (él)."],["No, she doesn't.","No (ella)."]],["OK, thanks!","Va, ¡gracias!"]],
+["What do you usually do on weekends?","¿Qué haces normalmente los fines de semana?","i |go|clean|watch|see|visit|sleep|play|nothing|family",[["I usually visit my parents.","Normalmente visito a mis papás."],["I clean the house and watch movies.","Limpio la casa y veo películas."]],["Sounds good to me!","¡Me parece muy bien!"]]
+],
+"n1-u5":[
+["What do you do for fun?","¿Qué haces para divertirte?","i |play|watch|go|listen|read|dance|sing|cook|run|music|movies",[["I play soccer with my friends.","Juego futbol con mis amigos."],["I listen to music.","Escucho música."]],["That sounds fun!","¡Suena divertido!"]],
+["How often do you exercise?","¿Qué tan seguido haces ejercicio?","every|once|twice|times|never|always|often|sometimes|day|week|hardly",[["I exercise twice a week.","Hago ejercicio dos veces por semana."],["I never exercise.","Nunca hago ejercicio."]],["Good to know. Robots never exercise!","Bueno saberlo. ¡Los robots nunca hacemos ejercicio!"]],
+["Who do you usually have dinner with?","¿Con quién cenas normalmente?","with|my|i |family|alone|friends|nobody",[["I have dinner with my family.","Ceno con mi familia."],["I usually eat alone.","Normalmente como solo."]],["Enjoy your dinner!","¡Disfruta tu cena!"]],
+["Do you go out on Fridays?","¿Sales los viernes?","",[["Yes, I do. I go dancing.","Sí. Voy a bailar."],["No, I don't. I'm always tired.","No. Siempre estoy cansado."]],["I understand you!","¡Te entiendo!"]],
+["What do you watch on TV?","¿Qué ves en la tele?","i |watch|soccer|news|movies|shows|series|sports|nothing|cartoons|soap|do not",[["I watch movies and soccer games.","Veo películas y partidos de futbol."],["I watch the news every night.","Veo las noticias todas las noches."]],["Great! I like cartoons.","¡Muy bien! A mí me gustan las caricaturas."]]
+],
+"n1-u6":[
+["What's your neighborhood like?","¿Cómo es tu colonia?","is|quiet|noisy|nice|busy|there|small|big|boring|beautiful|clean|safe",[["It's quiet and pretty small.","Es tranquila y algo chica."],["It's noisy, but I like it.","Es ruidosa, pero me gusta."]],["Thanks for telling me!","¡Gracias por contarme!"]],
+["Is there a park near your house?","¿Hay un parque cerca de tu casa?","",[["Yes, there is.","Sí hay."],["No, there isn't.","No hay."]],["OK! I love parks.","¡Va! A mí me encantan los parques."]],
+["Are there any good restaurants there?","¿Hay buenos restaurantes ahí?","",[["Yes, there are. There are two taco places.","Sí. Hay dos taquerías."],["No, there aren't.","No hay."]],["I see! Now I'm hungry.","¡Ya veo! Ya me dio hambre."]],
+["What time does the supermarket open?","¿A qué hora abre el súper?","at|\\d|seven|eight|nine|six|know|open|hours",[["It opens at eight.","Abre a las ocho."],["At seven in the morning.","A las siete de la mañana."]],["Perfect, thank you!","¡Perfecto, gracias!"]],
+["What do you like about your city?","¿Qué te gusta de tu ciudad?","i |like|love|food|people|park|there|the |it|nothing",[["I like the food and the people.","Me gusta la comida y la gente."],["There are a lot of museums.","Hay muchos museos."]],["I want to visit your city!","¡Quiero visitar tu ciudad!"]]
+],
+"n1-u7":[
+["What are you doing right now?","¿Qué estás haciendo ahorita?","ing",[["I'm studying English.","Estoy estudiando inglés."],["I'm talking to a robot!","¡Estoy hablando con un robot!"]],["Ha, ha! Great work!","¡Ja, ja! ¡Muy bien!"]],
+["How's the weather today?","¿Cómo está el clima hoy?","is|sunny|raining|cloudy|hot|cold|warm|windy|cool|snowing",[["It's sunny and hot.","Hace sol y calor."],["It's raining.","Está lloviendo."]],["Thanks! I don't like the rain.","¡Gracias! No me gusta la lluvia."]],
+["Are you working today?","¿Estás trabajando hoy?","",[["Yes, I am.","Sí."],["No, I'm not. I'm resting.","No. Estoy descansando."]],["OK, I see!","¡Va, ya veo!"]],
+["What is your family doing now?","¿Qué está haciendo tu familia ahorita?","ing|know",[["They're watching TV.","Están viendo la tele."],["My son is playing in the park.","Mi hijo está jugando en el parque."]],["Say hello to them!","¡Salúdamelos!"]],
+["What sport do you like?","¿Qué deporte te gusta?","i |like|love|soccer|tennis|basketball|baseball|swimming|running|volleyball|boxing|do not",[["I like soccer.","Me gusta el futbol."],["I love swimming.","Me encanta la natación."]],["Good choice! I play tennis.","¡Buena elección! Yo juego tenis."]]
+],
+"n1-u8":[
+["You're in a store. Hi! Can I help you?","Estás en una tienda. ¡Hola! ¿Le puedo ayudar?","yes|no|looking|need|want|how much|thanks|just",[["Yes, please. I want to buy a jacket.","Sí, por favor. Quiero comprar una chamarra."],["No, thanks. I'm just looking.","No, gracias. Solo estoy viendo."]],["Of course! Take your time.","¡Claro! Con calma."]],
+["What color do you want?","¿De qué color quiere?","blue|red|black|white|green|yellow|brown|gray|pink|orange|purple|color|one",[["I want the blue one.","Quiero la azul."],["Black, please.","Negro, por favor."]],["Very nice color!","¡Muy bonito color!"]],
+["Here you are. Do you like it?","Aquí tiene. ¿Le gusta?","",[["Yes, I do. How much is it?","Sí. ¿Cuánto cuesta?"],["No, I don't. It's too big.","No. Es muy grande."]],["OK! It's twenty dollars.","¡Va! Cuesta veinte dólares."]],
+["What do you wear to work?","¿Qué te pones para trabajar?","i |wear|jeans|shirt|uniform|suit|shoes|pants|dress|clothes",[["I wear jeans and a shirt.","Uso pantalón de mezclilla y camisa."],["I have to wear a uniform.","Tengo que usar uniforme."]],["You look good, for sure!","¡Seguro te ves muy bien!"]],
+["What do you need to buy this week?","¿Qué necesitas comprar esta semana?","i |need|buy|want|have|nothing|shoes|food|a ",[["I need to buy some shoes.","Necesito comprar zapatos."],["I have to buy food.","Tengo que comprar comida."]],["Good luck with your shopping!","¡Suerte con tus compras!"]]
+],
+"n1-u9":[
+["What languages can you speak?","¿Qué idiomas hablas?","spanish|english|french|i can|speak|language|italian",[["I can speak Spanish and a little English.","Hablo español y un poco de inglés."],["I can speak Spanish.","Hablo español."]],["You can speak English with me!","¡Conmigo puedes hablar inglés!"]],
+["Can you cook?","¿Sabes cocinar?","",[["Yes, I can.","Sí."],["No, I can't. But I can eat!","No. ¡Pero sé comer!"]],["Ha, ha! I can't eat. I'm a robot.","¡Ja, ja! Yo no puedo comer. Soy un robot."]],
+["What's pozole? I don't know it.","¿Qué es el pozole? No lo conozco.","soup|food|it is|kind of|corn|mexican|dish",[["It's kind of like a soup.","Es algo así como una sopa."],["It's a Mexican soup with corn and meat.","Es una sopa mexicana con maíz y carne."]],["Mmm, it sounds delicious!","Mmm, ¡suena delicioso!"]],
+["What can tourists do in your city?","¿Qué pueden hacer los turistas en tu ciudad?","can|visit|eat|see|go|there|museum|park|beach",[["They can visit the museums.","Pueden visitar los museos."],["You can eat tacos and go sightseeing.","Puedes comer tacos y pasear."]],["What a great place!","¡Qué gran lugar!"]],
+["What country do you want to visit?","¿Qué país quieres visitar?","i |want|italy|japan|france|canada|spain|brazil|china|states|to |visit",[["I want to visit Japan.","Quiero visitar Japón."],["I want to go to Italy.","Quiero ir a Italia."]],["Take me with you!","¡Llévame contigo!"]]
+],
+"n1-u10":[
+["What did you do yesterday?","¿Qué hiciste ayer?","i |went|worked|stayed|studied|had|did|made|watched|nothing",[["I worked all day.","Trabajé todo el día."],["I stayed home and slept.","Me quedé en casa y dormí."]],["Thanks for telling me!","¡Gracias por contarme!"]],
+["Did you sleep well last night?","¿Dormiste bien anoche?","",[["Yes, I did.","Sí."],["No, I didn't. I slept four hours.","No. Dormí cuatro horas."]],["OK! Sleep is important.","¡Va! Dormir es importante."]],
+["What did you have for breakfast?","¿Qué desayunaste?","i |had|ate|eggs|coffee|bread|fruit|nothing|did not|cereal|tacos",[["I had eggs and coffee.","Desayuné huevos y café."],["I didn't have breakfast.","No desayuné."]],["I had electricity!","¡Yo desayuné electricidad!"]],
+["Where did you go last weekend?","¿A dónde fuiste el fin de semana pasado?","went|go|to |home|stayed|nowhere|park|did not",[["I went to the park with my kids.","Fui al parque con mis hijos."],["I didn't go out. I stayed home.","No salí. Me quedé en casa."]],["Sounds nice!","¡Suena bien!"]],
+["I got a new battery yesterday! What do you say to me?","¡Ayer me pusieron una batería nueva! ¿Qué me dices?","good for you|great|congratulations|nice|good|cool|you did|awesome|really|happy",[["You did? Good for you!","¿De verdad? ¡Bien por ti!"],["That's great!","¡Qué padre!"]],["Thank you! You're very kind.","¡Gracias! Eres muy amable."]]
+],
+"n1-u11":[
+["Where were you born?","¿Dónde naciste?","born|in |mexico",[["I was born in Puebla.","Nací en Puebla."],["In Monterrey.","En Monterrey."]],["I was born in a computer!","¡Yo nací en una computadora!"]],
+["What were you like as a kid?","¿Cómo eras de niño?","was|were|shy|quiet|happy|funny|terrible|good|bad|i ",[["I was shy and quiet.","Era tímido y callado."],["I was a happy kid.","Era un niño feliz."]],["How cute!","¡Qué ternura!"]],
+["Did you like school?","¿Te gustaba la escuela?","",[["Yes, I did.","Sí."],["No, I didn't. It was boring.","No. Era aburrida."]],["I understand!","¡Te entiendo!"]],
+["Who was your favorite teacher?","¿Quién era tu maestro favorito?","was|mr|mrs|ms|my|teacher|remember|miss",[["My favorite teacher was Mrs. Vega.","Mi maestra favorita era la señora Vega."],["It was Mr. Ruiz. He was funny.","Era el señor Ruiz. Era chistoso."]],["Good teachers are important!","¡Los buenos maestros son importantes!"]],
+["Anyway, where were you last night?","En fin, ¿dónde estabas anoche?","was|at |home|work|in |were",[["I was at home.","Estaba en casa."],["I was at a party.","Estaba en una fiesta."]],["OK! It was nice talking to you.","¡Va! Me dio gusto platicar contigo."]]
+],
+"n1-u12":[
+["Hello! I'm your waiter. Are you ready to order?","¡Hola! Soy su mesero. ¿Listo para ordenar?","",[["Yes. I'd like the chicken, please.","Sí. Quisiera el pollo, por favor."],["Yes, I am. I'll have the soup.","Sí. Voy a querer la sopa."]],["Very good!","¡Muy bien!"]],
+["Would you like something to drink?","¿Le gustaría algo de tomar?","",[["Yes, please. I'd like some water.","Sí, por favor. Quisiera agua."],["No, thanks.","No, gracias."]],["Of course!","¡Claro!"]],
+["Do you like spicy food?","¿Le gusta la comida picante?","",[["Yes, I do.","Sí."],["No, I don't.","No."]],["Thanks, I'll tell the cook.","Gracias, le aviso al cocinero."]],
+["What do you usually have for lunch?","¿Qué comes normalmente?","i |have|eat|chicken|rice|beans|tacos|soup|salad|usually|fish",[["I usually have chicken and rice.","Normalmente como pollo con arroz."],["I eat soup and some fruit.","Como sopa y algo de fruta."]],["Sounds delicious!","¡Suena delicioso!"]],
+["Anything else?","¿Algo más?","no|yes|check|please|thanks|dessert|full|water|like",[["No, thanks. Can I have the check, please?","No, gracias. ¿Me trae la cuenta, por favor?"],["Yes, please. I'd like some dessert.","Sí, por favor. Quisiera un postre."]],["Right away! Thank you.","¡Enseguida! Gracias."]]
+],
+"n2-u1":[
+["Hi! Is this your first time here?","¡Hola! ¿Es tu primera vez aquí?","",[["Yes, it is.","Sí."],["No, it isn't. I come here a lot.","No. Vengo mucho."]],["Welcome! I'm Bip.","¡Bienvenido! Soy Bip."]],
+["What do you do for a living?","¿A qué te dedicas?","i |work|am|student|have|own|teach|job",[["I work in an office.","Trabajo en una oficina."],["I'm a mechanic.","Soy mecánico."]],["That's an important job!","¡Es un trabajo importante!"]],
+["Where did you grow up?","¿Dónde creciste?","grew|in |here|from|on ",[["I grew up in Oaxaca.","Crecí en Oaxaca."],["I grew up here.","Crecí aquí."]],["I grew up on the Internet!","¡Yo crecí en internet!"]],
+["How did you meet your best friend?","¿Cómo conociste a tu mejor amigo?","met|at |work|school|in |friend|worked",[["We met at school.","Nos conocimos en la escuela."],["I met her at work.","La conocí en el trabajo."]],["Good friends are great!","¡Los buenos amigos son lo máximo!"]],
+["Do you live alone?","¿Vives solo?","",[["Yes, I do.","Sí."],["No, I don't. I live with my family.","No. Vivo con mi familia."]],["It was great to meet you!","¡Qué gusto conocerte!"]]
+],
+"n2-u2":[
+["What do you enjoy doing in your free time?","¿Qué disfrutas hacer en tu tiempo libre?","ing|i |music|sports|movies",[["I enjoy cooking.","Disfruto cocinar."],["I like watching videos.","Me gusta ver videos."]],["Nice! I enjoy talking to people.","¡Qué bien! Yo disfruto platicar con la gente."]],
+["What are you good at?","¿Para qué eres bueno?","good at|ing|i |math|sports|nothing|music|can",[["I'm good at fixing things.","Soy bueno para arreglar cosas."],["I'm good at math.","Soy bueno para las matemáticas."]],["That's a great talent!","¡Es un gran talento!"]],
+["Do you know how to swim?","¿Sabes nadar?","",[["Yes, I do.","Sí."],["No, I don't. I want to learn.","No. Quiero aprender."]],["Robots can't swim. Water is bad for me!","Los robots no nadamos. ¡El agua me hace daño!"]],
+["I love old songs! And you?","¡Me encantan las canciones viejas! ¿Y a ti?","so do i|me too|i |love|like|do not|not",[["So do I!","¡A mí también!"],["I don't like them. I like new songs.","A mí no. Me gustan las canciones nuevas."]],["Music is the best!","¡La música es lo mejor!"]],
+["What do you want to learn this year?","¿Qué quieres aprender este año?","i |want|to |english|learn",[["I want to learn to dance.","Quiero aprender a bailar."],["I want to speak English well.","Quiero hablar bien inglés."]],["You can do it!","¡Tú puedes!"]]
+],
+"n2-u3":[
+["How are you feeling these days?","¿Cómo te has sentido estos días?","i |am|good|fine|tired|great|well|bad|sick|ok|better|feel",[["I'm feeling great.","Me siento muy bien."],["I'm always tired these days.","Estos días siempre estoy cansado."]],["Thanks for telling me.","Gracias por contarme."]],
+["Are you getting enough sleep?","¿Estás durmiendo lo suficiente?","",[["Yes, I am.","Sí."],["No, I'm not. I sleep five hours.","No. Duermo cinco horas."]],["Eight hours is a good idea!","¡Ocho horas es buena idea!"]],
+["What do you do when you have a cold?","¿Qué haces cuando tienes gripa?","i |drink|take|stay|sleep|tea|doctor|rest|medicine|when",[["When I have a cold, I drink hot tea.","Cuando tengo gripa, tomo té caliente."],["I stay home and rest.","Me quedo en casa y descanso."]],["Good idea!","¡Buena idea!"]],
+["Do you usually eat healthy food?","¿Normalmente comes comida saludable?","",[["Yes, I do. I eat a lot of fruit.","Sí. Como mucha fruta."],["No, I don't. I love junk food.","No. Me encanta la comida chatarra."]],["OK! I only eat batteries.","¡Va! Yo solo como pilas."]],
+["What do you do to get in shape?","¿Qué haces para ponerte en forma?","i |exercise|run|walk|gym|nothing|eat|ing|work out|dance|swim",[["I walk every day.","Camino todos los días."],["These days I'm going to the gym.","Estos días estoy yendo al gimnasio."]],["Keep going! Take care.","¡Sigue así! Cuídate."]]
+],
+"n2-u4":[
+["What are you going to do this weekend?","¿Qué vas a hacer este fin de semana?","going|ing|i |stay|nothing|to |will",[["I'm going to visit my family.","Voy a visitar a mi familia."],["I'm going to stay home.","Me voy a quedar en casa."]],["Have a good weekend!","¡Buen fin de semana!"]],
+["Are you going to celebrate your birthday this year?","¿Vas a festejar tu cumpleaños este año?","",[["Yes, I am. I'm going to have a party.","Sí. Voy a hacer una fiesta."],["No, I'm not.","No."]],["OK! I'm going to be two years old.","¡Va! Yo voy a cumplir dos años."]],
+["I'm having a party on Saturday. Would you like to come?","Voy a hacer una fiesta el sábado. ¿Te gustaría venir?","love|like|yes|sure|can|thanks|sorry|sounds|but",[["I'd love to! What time?","¡Me encantaría! ¿A qué hora?"],["I'd love to, but I have to work.","Me encantaría, pero tengo que trabajar."]],["Thank you for your answer!","¡Gracias por contestarme!"]],
+["What does your family do on Christmas Eve?","¿Qué hace tu familia en Nochebuena?","we|they|my|dinner|eat|have|celebrate|nothing|do not|together",[["We have a big dinner together.","Cenamos mucho todos juntos."],["They dance and eat tamales.","Bailan y comen tamales."]],["What a nice tradition!","¡Qué bonita tradición!"]],
+["I passed my robot exam! What do you say?","¡Pasé mi examen de robot! ¿Qué me dices?","congratulations|good for you|great|nice|cool|good|awesome|wow",[["Congratulations!","¡Felicidades!"],["That's great! Good for you!","¡Qué padre! ¡Bien por ti!"]],["Thank you! Let's celebrate!","¡Gracias! ¡A festejar!"]]
+],
+"n2-u5":[
+["Where did you use to live as a kid?","¿Dónde vivías de niño?","used to|lived|in |here|on |same",[["I used to live in a small town.","Vivía en un pueblo."],["I used to live on a farm.","Vivía en un rancho."]],["What a nice memory!","¡Qué bonito recuerdo!"]],
+["What did you use to play?","¿A qué jugabas?","used to|played|i |soccer|with|hide|games",[["I used to play soccer in the street.","Jugaba futbol en la calle."],["I used to play with dolls.","Jugaba con muñecas."]],["That sounds fun!","¡Suena divertido!"]],
+["Did you use to get in trouble?","¿Te metías en problemas?","",[["Yes, I did. All the time!","Sí. ¡Todo el tiempo!"],["No, I didn't. I was a good kid.","No. Me portaba bien."]],["Ha, ha! I believe you.","¡Ja, ja! Te creo."]],
+["What were you scared of?","¿A qué le tenías miedo?","scared|dogs|dark|was|of|nothing|i |spiders|ghosts|the ",[["I was scared of the dark.","Le tenía miedo a la oscuridad."],["I used to be scared of dogs.","Me daban miedo los perros."]],["I'm scared of water!","¡A mí me da miedo el agua!"]],
+["What food didn't you like?","¿Qué comida no te gustaba?","like|i |fish|vegetables|soup|onion|did not|liver|beans|everything",[["I didn't use to like vegetables.","No me gustaban las verduras."],["I didn't like fish.","No me gustaba el pescado."]],["Thank you for your stories!","¡Gracias por tus historias!"]]
+],
+"n2-u6":[
+["Excuse me! Is there an ATM near your house?","¡Disculpa! ¿Hay un cajero cerca de tu casa?","",[["Yes, there is. It's on the corner.","Sí. Está en la esquina."],["No, there isn't.","No hay."]],["Thank you!","¡Gracias!"]],
+["I'm at your house. Can you tell me how to get to the store?","Estoy en tu casa. ¿Me puedes decir cómo llegar a la tienda?","go|turn|straight|left|right|block|corner|it is|next|across|street",[["Go straight for two blocks and turn left.","Sigue derecho dos cuadras y da vuelta a la izquierda."],["Go straight. It's on your right.","Sigue derecho. Está a tu derecha."]],["Got it. Thanks a lot!","Ya entendí. ¡Muchas gracias!"]],
+["The museum is across from the bank. Can you repeat that?","El museo está enfrente del banco. ¿Lo puedes repetir?","across|bank|museum|what",[["Across from the bank?","¿Enfrente del banco?"],["The museum is across from the bank.","El museo está enfrente del banco."]],["Yes, that's right!","¡Sí, así es!"]],
+["Do you get lost easily?","¿Te pierdes con facilidad?","",[["Yes, I do.","Sí."],["No, I don't. I use a map.","No. Uso un mapa."]],["I have a map in my head!","¡Yo traigo un mapa en la cabeza!"]],
+["What is there to see downtown?","¿Qué hay para ver en el centro?","there|museum|park|church|can|see|the |square|store|a ",[["There's a big church and a museum.","Hay una iglesia grande y un museo."],["You can see the square.","Puedes ver la plaza."]],["I want to go there!","¡Quiero ir!"]]
+],
+"n2-u7":[
+["I'm going to visit Mexico! What should I take?","¡Voy a visitar México! ¿Qué debería llevar?","should|take|could|sunscreen|jacket|you|money|passport|bring|a ",[["You should take sunscreen.","Deberías llevar bloqueador."],["You could bring a hat.","Podrías llevar un sombrero."]],["Good idea! I'll pack it.","¡Buena idea! Lo empaco."]],
+["Is it easy to get around in your city?","¿Es fácil moverse en tu ciudad?","",[["Yes, it is. You can take the bus.","Sí. Puedes tomar el camión."],["No, it isn't. There's a lot of traffic.","No. Hay mucho tráfico."]],["Thanks for the information!","¡Gracias por la información!"]],
+["Why are you studying English?","¿Para qué estudias inglés?","to |because|for|i |want|work|travel",[["To travel.","Para viajar."],["I'm studying English to get a better job.","Estudio inglés para conseguir un mejor trabajo."]],["That's a great reason!","¡Es una gran razón!"]],
+["Why don't we go to the beach?","¿Por qué no vamos a la playa?","idea|yes|great|sounds|sure|i |ok|like|guess|love|maybe|but",[["That's a great idea!","¡Qué buena idea!"],["Maybe. I guess it's expensive.","Tal vez. Supongo que es caro."]],["Let's talk about it later!","¡Luego lo platicamos!"]],
+["What was your last trip?","¿Cuál fue tu último viaje?","went|to |was|i |trip|visited|never|in ",[["I went to Acapulco last year.","Fui a Acapulco el año pasado."],["I visited my family in León.","Visité a mi familia en León."]],["I hope you travel again soon!","¡Ojalá viajes pronto otra vez!"]]
+],
+"n2-u8":[
+["I found a phone. Whose phone is this?","Encontré un teléfono. ¿De quién es?","mine|my|is|not|his|hers|know|yours",[["It's mine. Thank you!","Es mío. ¡Gracias!"],["It's not mine. It's my brother's.","No es mío. Es de mi hermano."]],["OK! Here you are.","¡Va! Aquí tienes."]],
+["What's your room like?","¿Cómo es tu cuarto?","is|mess|tidy|big|small|there|has|it|clean|nice",[["It's small and tidy.","Es chico y está ordenado."],["It's a mess!","¡Es un desastre!"]],["Ha, ha! Thanks for telling me.","¡Ja, ja! Gracias por contarme."]],
+["Where do you keep your keys?","¿Dónde guardas tus llaves?","in |on |keep|table|drawer|bag|pocket|next|by ",[["I keep them in a drawer.","Las guardo en un cajón."],["On the table, next to the door.","En la mesa, junto a la puerta."]],["Good place!","¡Buen lugar!"]],
+["Do you mind if I borrow your charger?","¿Te molesta si te pido prestado tu cargador?","no|not at all|sure|go ahead|sorry|yes|but|of course",[["No, go right ahead.","No, adelante."],["Not at all.","Para nada."]],["Thank you! I need energy.","¡Gracias! Necesito energía."]],
+["I have a red lamp and a blue lamp. Which one do you want?","Tengo una lámpara roja y una azul. ¿Cuál quieres?","red|blue|one|both",[["I want the blue one.","Quiero la azul."],["The red one, please.","La roja, por favor."]],["It's yours!","¡Es tuya!"]]
+],
+"n2-u9":[
+["What were you doing last night at nine?","¿Qué estabas haciendo anoche a las nueve?","ing|i was|sleep|home",[["I was watching TV.","Estaba viendo la tele."],["I was having dinner with my family.","Estaba cenando con mi familia."]],["OK, I see!","¡Va, ya veo!"]],
+["Did you ever break a bone?","¿Alguna vez te rompiste un hueso?","",[["Yes, I did. I broke my arm.","Sí. Me rompí el brazo."],["No, I didn't.","No."]],["I broke my antenna once!","¡Yo una vez me rompí la antena!"]],
+["I fell off a table yesterday! What do you say?","¡Ayer me caí de una mesa! ¿Qué me dices?","oh|no|hurt|ok|bet|sorry|poor|awful|are you",[["Oh, no! Are you OK?","¡Ay, no! ¿Estás bien?"],["I bet it hurt!","¡Seguro te dolió!"]],["I'm fine now, thank you!","¡Ya estoy bien, gracias!"]],
+["Tell me about an accident. What happened?","Cuéntame de un accidente. ¿Qué pasó?","i |was|fell|cut|burned|broke|hurt|my|nothing|when",[["I cut my finger when I was cooking.","Me corté el dedo cuando estaba cocinando."],["I was running and I fell.","Iba corriendo y me caí."]],["Oh, no! Be careful.","¡Ay, no! Ten cuidado."]],
+["Was it raining this morning?","¿Estaba lloviendo en la mañana?","",[["Yes, it was.","Sí."],["No, it wasn't. It was sunny.","No. Hacía sol."]],["Thanks! You tell good stories.","¡Gracias! Cuentas buenas historias."]]
+],
+"n2-u10":[
+["Hello? This is Bip. Who's calling?","¿Bueno? Habla Bip. ¿Quién habla?","this is|it is|i am|my name",[["Hi, this is Alex.","Hola, habla Alex."],["This is Carla.","Habla Carla."]],["Hi! It's good to hear from you.","¡Hola! Qué gusto saber de ti."]],
+["Do you prefer to call or to text?","¿Prefieres llamar o mandar mensaje?","text|call|i |prefer|like|both|messages",[["I prefer to text. It's faster.","Prefiero mandar mensaje. Es más rápido."],["I like to call.","Me gusta llamar."]],["Good to know!","¡Bueno saberlo!"]],
+["Which is better, your old phone or your new phone?","¿Cuál es mejor, tu teléfono viejo o el nuevo?","better|new|old|is|one|same|my",[["My new phone is better.","Mi teléfono nuevo es mejor."],["My old phone was better than this one.","Mi teléfono viejo era mejor que este."]],["I like new things too!","¡A mí también me gustan las cosas nuevas!"]],
+["Sorry, you're breaking up! What do you say?","Perdón, ¡se te corta! ¿Qué me dices?","call|back|hear|hold|better|can|sorry|second|later",[["I'll call you back.","Ahorita te marco."],["Can you hear me now?","¿Ya me oyes?"]],["OK, now it's better!","Va, ¡ya se oye mejor!"]],
+["Do you use social media every day?","¿Usas redes sociales todos los días?","",[["Yes, I do.","Sí."],["No, I don't. I use it on weekends.","No. Las uso los fines de semana."]],["Thanks for calling. Bye!","Gracias por llamar. ¡Adiós!"]]
+],
+"n2-u11":[
+["I'm going to the airport to pick you up. What do you look like?","Voy por ti al aeropuerto. ¿Cómo eres físicamente?","i |am|have|tall|short|hair|wear|glasses|thin",[["I'm tall and I have short hair.","Soy alto y tengo el pelo corto."],["I'm short and I wear glasses.","Soy bajito y uso lentes."]],["Perfect! I'll find you.","¡Perfecto! Te voy a encontrar."]],
+["What are you wearing?","¿Qué traes puesto?","wearing|shirt|jeans|dress|jacket|a |blue|red|black|pants",[["I'm wearing jeans and a white shirt.","Traigo pantalón de mezclilla y camisa blanca."],["I'm wearing a red jacket.","Traigo una chamarra roja."]],["Great, thank you!","¡Muy bien, gracias!"]],
+["Who do you look like in your family?","¿A quién te pareces de tu familia?","like|my|i |father|mother|nobody|dad|mom",[["I look like my mother.","Me parezco a mi mamá."],["Everyone says I look like my dad.","Todos dicen que me parezco a mi papá."]],["I look like my charger!","¡Yo me parezco a mi cargador!"]],
+["Does your best friend have long hair?","¿Tu mejor amigo tiene el pelo largo?","",[["Yes, she does.","Sí (ella)."],["No, he doesn't. He's bald!","No (él). ¡Está pelón!"]],["Ha, ha! OK.","¡Ja, ja! Va."]],
+["You see many people. Which one is your friend?","Ves a mucha gente. ¿Cuál es tu amigo?","the |with|in |wearing|ing|one|he is|she is",[["The one with the beard.","El de la barba."],["She's the woman in the blue dress.","Es la mujer del vestido azul."]],["Oh, I see your friend now!","¡Ah, ya vi a tu amigo!"]]
+],
+"n2-u12":[
+["What are your plans for next year?","¿Qué planes tienes para el año que entra?","going|might|i |will|to |plan|want|know|not sure",[["I'm going to look for a new job.","Voy a buscar otro trabajo."],["I might move to another city.","Puede que me mude a otra ciudad."]],["Good luck with your plans!","¡Suerte con tus planes!"]],
+["This box is really heavy! Can you help me?","¡Esta caja pesa mucho! ¿Me ayudas?","",[["Sure, I'll help you.","Claro, yo te ayudo."],["Yes, I can. I'll carry it.","Sí. Yo la cargo."]],["You're very kind!","¡Eres muy amable!"]],
+["Will you practice English tomorrow?","¿Vas a practicar inglés mañana?","",[["Yes, I will. I promise.","Sí. Lo prometo."],["No, I won't. I have to work.","No. Tengo que trabajar."]],["OK! I'll be here for you.","¡Va! Aquí voy a estar."]],
+["Don't forget me! What do you say?","¡No me olvides! ¿Qué me dices?","will not|never|promise|do not|i will|worry|remember",[["I won't. I promise.","No te olvido. Lo prometo."],["Don't worry. I won't forget you.","No te preocupes. No te voy a olvidar."]],["Aww, thank you!","¡Ay, gracias!"]],
+["Where will you be in ten years?","¿Dónde vas a estar en diez años?","will|might|i |in |know|be|think|maybe|here",[["I think I'll be in my own house.","Creo que voy a estar en mi propia casa."],["I might live in Canada.","Puede que viva en Canadá."]],["You finished the course with me. I'm proud of you!","Terminaste el curso conmigo. ¡Estoy orgulloso de ti!"]]
+]
+}
