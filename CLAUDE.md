@@ -71,4 +71,4 @@ Las pestañas de cada unidad son Clase (solo si existe `clase`), Película, Conv
 - 1.3.0: arreglo de apóstrofos y contracciones; clase con maestro.
 - 1.4.0: hoja de clase interactiva en Health; 5×5 ejercicios con 80% para pasar; unidades "sugeridas".
 - 1.5.0: pantalla de bienvenida con robot animado (`js/splash.js`).
-- 1.6.0: en la clase, la pantalla sigue lo que explica el maestro; narración y ejemplos de Health reescritos.
+- 1.6.0: en la clase, la pantalla sigue lo que explica el maestro; narración y ejemplos de Health reescritos; la sincronización ya conserva el avance de la clase y de Conversación (`mergeState`: si agregas un dato nuevo al avance de una unidad, inclúyelo ahí o se borra al sincronizar).

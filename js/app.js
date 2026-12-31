@@ -33,7 +33,12 @@ function mergeState(remote) {
   if (!remote) return;
   const a = ST.adulto, r = remote.adulto || {};
   a.xp = Math.max(a.xp || 0, r.xp || 0); a.days = [...new Set([...(a.days || []), ...(r.days || [])])].sort().slice(-400);
-  for (const k in (r.u || {})) { const x = a.u[k] || {}, y = r.u[k] || {}; a.u[k] = { stars: Math.max(x.stars || 0, y.stars || 0), best: Math.max(x.best || 0, y.best || 0), lesson: !!(x.lesson || y.lesson), video: !!(x.video || y.video), rush: Math.max(x.rush || 0, y.rush || 0), mem: Math.min(x.mem || 99, y.mem || 99) }; }
+  for (const k in (r.u || {})) { const x = a.u[k] || {}, y = r.u[k] || {}; a.u[k] = { stars: Math.max(x.stars || 0, y.stars || 0), best: Math.max(x.best || 0, y.best || 0), lesson: !!(x.lesson || y.lesson), video: !!(x.video || y.video), rush: Math.max(x.rush || 0, y.rush || 0), mem: Math.min(x.mem || 99, y.mem || 99) };
+    // Conversación y clase: se queda el mejor resultado de los dos lados.
+    const mejor = (p = {}, q = {}) => { const o = Object.assign({}, p); for (const j in q) o[j] = Math.max(o[j] || 0, q[j] || 0); return o; };
+    if (x.conv || y.conv) a.u[k].conv = mejor(x.conv, y.conv);
+    if (x.clase || y.clase) { const c = x.clase || {}, d = y.clase || {}; a.u[k].clase = Object.assign({}, d, c, { best: mejor(c.best, d.best) }); if (c.fin || d.fin) a.u[k].clase.fin = true; }
+  }
   for (const k in (r.learned || {})) a.learned[k] = 1;
   if (!a.last && r.last) a.last = r.last;
   a.words = a.words || {}; for (const k in (r.words || {})) { const x = a.words[k], y = r.words[k]; if (!x || (y.t || 0) > (x.t || 0)) a.words[k] = y; }
