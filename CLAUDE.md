@@ -47,8 +47,12 @@ Las pestañas de cada unidad son Clase (solo si existe `clase`), Película, Conv
 
 ### `clase` (por ahora SOLO la tiene Nivel 2 · Unidad 3 "Health": es el modelo a seguir)
 - **`hoja`**: lista de secciones numeradas, al estilo de una hoja "Cómo se calcula". Los tipos son `idea`, `linea`, `pasos`, `builder`, `estado`, `whenif`, `reaccion` y `errores`.
-  - Cada sección trae `voz`: una lista de `[idioma, texto, acción opcional]`.
-  - Las acciones son `hl:n` (resaltar el elemento n), `tl:n` (mover la línea del tiempo) y `b:sujeto,tiempo,forma` (mover el constructor de oraciones).
+  - Cada sección trae `voz`: una lista de `[idioma, texto hablado, acción, texto de la barra]`. El último es corto: la idea clave (o la traducción si la línea es en inglés), no la transcripción.
+  - En una línea en español, lo que va entre `{llaves}` se dice con la voz en inglés.
+  - Las acciones son `hl:n` (resaltar el elemento n; `hl:m` metas, `hl:f` frases), `tl:n` (mover la línea del tiempo), `b:sujeto,tiempo,forma` (mover el constructor de oraciones) y `w:When|If,situación,acción` (mover el armador de When / If).
+  - **La pantalla sigue al maestro** (`follow` en `paneHoja`): lo resaltado siempre queda a la vista debajo de la barra. Pon acción en cada línea.
+  - **La narración explica, no lee la pantalla:** da el porqué, una situación real (consulta médica, oficina), comparaciones con el español y preguntas al alumno. Ejemplos profesionales, cortos y fáciles.
+  - La plantilla vigente es `tools/hoja_n2u3.json` (la de `hoja_n2u3.py` es la versión anterior).
   - El maestro narra sección por sección y la barra fija tiene Explicación con voz, Atrás, Siguiente y Detener.
 - **`guiada`**: práctica guiada.
 - **`ejercicios`**: **exactamente 5 ejercicios de 5 preguntas cada uno** (tipos `verbo`, `pista`, `error`, `dialogo` y `sobreti`).
@@ -67,3 +71,4 @@ Las pestañas de cada unidad son Clase (solo si existe `clase`), Película, Conv
 - 1.3.0: arreglo de apóstrofos y contracciones; clase con maestro.
 - 1.4.0: hoja de clase interactiva en Health; 5×5 ejercicios con 80% para pasar; unidades "sugeridas".
 - 1.5.0: pantalla de bienvenida con robot animado (`js/splash.js`).
+- 1.6.0: en la clase, la pantalla sigue lo que explica el maestro; narración y ejemplos de Health reescritos.
